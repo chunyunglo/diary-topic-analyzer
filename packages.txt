@@ -1,0 +1,7 @@
+libsm6
+libxext6
+libxrender-dev
+libgomp1
+fonts-noto-cjk
+fonts-arphic-uming
+fonts-arphic-ukai
